@@ -1,0 +1,3 @@
+[submodule "psi-token/lib/forge-std"]
+	path = psi-token/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
